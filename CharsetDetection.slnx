@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/scripts/">
+    <Project Path="scripts/CharsetDetection.Smoke/CharsetDetection.Smoke.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CharsetDetection/CharsetDetection.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CharsetDetection.Tests/CharsetDetection.Tests.csproj" />
+  </Folder>
+</Solution>
